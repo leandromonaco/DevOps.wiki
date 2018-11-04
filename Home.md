@@ -1,6 +1,13 @@
+**Azure CLI**
+
+https://docs.microsoft.com/en-us/cli/azure/get-started-with-azure-cli?view=azure-cli-latest
+https://docs.microsoft.com/en-us/azure/governance/blueprints/
+
 **Azure Client Samples**
 
-https://docs.microsoft.com/en-us/azure/virtual-machines/linux/cli-samples
+https://docs.microsoft.com/en-us/azure/app-service/app-service-cli-samples
+
+ws/cli-samples
 
 **Windows PowerShell Profiles**
 
