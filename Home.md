@@ -1,3 +1,5 @@
+**Troubleshooting authorization for a YAML pipeline:** https://aka.ms/yamlauthz
+
 **Azure CLI**
 
 https://docs.microsoft.com/en-us/cli/azure/get-started-with-azure-cli?view=azure-cli-latest
