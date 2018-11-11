@@ -1,3 +1,5 @@
+Database project needs msbuild: https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/build/msbuild?view=vsts
+
 **Troubleshooting authorization for a YAML pipeline:** https://aka.ms/yamlauthz
 
 **Azure CLI**
