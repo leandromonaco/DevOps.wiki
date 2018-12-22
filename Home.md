@@ -1,3 +1,5 @@
+https://azure.microsoft.com/en-us/blog/top-3-free-resources-developers-need-for-learning-azure/
+
 Database project needs msbuild: https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/build/msbuild?view=vsts
 
 **Troubleshooting authorization for a YAML pipeline:** https://aka.ms/yamlauthz
