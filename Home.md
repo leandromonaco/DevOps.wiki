@@ -1,9 +1,7 @@
-https://www.docker.com/
-https://kubernetes.io/
-
-
-https://azure.microsoft.com/en-us/blog/top-3-free-resources-developers-need-for-learning-azure/
-https://www.microsoft.com/en-us/sql-server/developer-get-started/sql-devops/
+* https://www.docker.com/
+* https://kubernetes.io/
+* https://azure.microsoft.com/en-us/blog/top-3-free-resources-developers-need-for-learning-azure/
+* https://www.microsoft.com/en-us/sql-server/developer-get-started/sql-devops/
 
 Database project needs msbuild: https://docs.microsoft.com/en-us/azure/devops/pipelines/tasks/build/msbuild?view=vsts
 
